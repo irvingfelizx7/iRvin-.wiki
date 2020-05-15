@@ -1,0 +1,1 @@
+Si te dejan sólo no te preocupes mientras tu sepas q tu puedes salir adelante sólo y creas en ty
